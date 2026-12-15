@@ -4,7 +4,7 @@
 Meu Nome é Renan Barros e esse é o meu perfil no GitHub
 
 ## Metas e Objetivos
-Estou estudando programação em JavaScript pela Alura
+Estou estudando Analise e Desenvolvimento de Sistemas pela Unoeste
 
 Busco me especializar na area e Desejo trabalhar em programação e desenvolvimento de software
 
